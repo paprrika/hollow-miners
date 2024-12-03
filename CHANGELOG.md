@@ -6,3 +6,4 @@
 - 2024-11-30: add .env.example
 - 2024-11-30: document deployment steps
 - 2024-12-03: style landing page
+- 2024-12-03: add pinata upload helper
