@@ -5,3 +5,4 @@
 - 2024-11-30: add opensea metadata fields
 - 2024-11-30: add .env.example
 - 2024-11-30: document deployment steps
+- 2024-12-03: style landing page
