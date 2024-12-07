@@ -8,3 +8,4 @@
 - 2024-12-03: style landing page
 - 2024-12-03: add pinata upload helper
 - 2024-12-03: fix royalty calculation
+- 2024-12-07: update contract compiler
