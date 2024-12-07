@@ -9,3 +9,4 @@
 - 2024-12-03: add pinata upload helper
 - 2024-12-03: fix royalty calculation
 - 2024-12-07: update contract compiler
+- 2024-12-07: add events for tracking
