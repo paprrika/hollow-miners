@@ -11,3 +11,4 @@
 - 2024-12-07: update contract compiler
 - 2024-12-07: add events for tracking
 - 2024-12-08: clean up unused imports
+- 2024-12-08: improve error handling in deploy script
