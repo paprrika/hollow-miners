@@ -12,3 +12,4 @@
 - 2024-12-07: add events for tracking
 - 2024-12-08: clean up unused imports
 - 2024-12-08: improve error handling in deploy script
+- 2024-12-09: add tests for the allowlist
