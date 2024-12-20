@@ -17,3 +17,4 @@
 - 2024-12-10: tweak gas limits in config
 - 2024-12-11: clean up unused imports
 - 2024-12-19: add frontend skeleton
+- 2024-12-20: update README with setup instructions
