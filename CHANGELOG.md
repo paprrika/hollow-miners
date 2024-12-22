@@ -19,3 +19,4 @@
 - 2024-12-19: add frontend skeleton
 - 2024-12-20: update README with setup instructions
 - 2024-12-20: add .env.example
+- 2024-12-22: add initial project scaffold
