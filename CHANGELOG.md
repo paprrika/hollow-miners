@@ -21,3 +21,4 @@
 - 2024-12-20: add .env.example
 - 2024-12-22: add initial project scaffold
 - 2024-12-23: document deployment steps
+- 2024-12-23: style landing page
