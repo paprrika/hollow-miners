@@ -20,3 +20,4 @@
 - 2024-12-20: update README with setup instructions
 - 2024-12-20: add .env.example
 - 2024-12-22: add initial project scaffold
+- 2024-12-23: document deployment steps
