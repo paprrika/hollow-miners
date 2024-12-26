@@ -24,3 +24,4 @@
 - 2024-12-23: style landing page
 - 2024-12-24: optimize tokenURI loop
 - 2024-12-26: configure hardhat network
+- 2024-12-26: wire up wallet connect
