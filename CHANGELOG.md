@@ -27,3 +27,4 @@
 - 2024-12-26: wire up wallet connect
 - 2024-12-29: add metadata generation script
 - 2024-12-29: optimize tokenURI loop
+- 2025-01-21: add initial project scaffold
