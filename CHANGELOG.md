@@ -30,3 +30,4 @@
 - 2025-01-21: add initial project scaffold
 - 2025-01-25: add collection config
 - 2025-01-25: add collection config
+- 2025-01-25: refactor contract for gas efficiency
