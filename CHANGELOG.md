@@ -31,3 +31,4 @@
 - 2025-01-25: add collection config
 - 2025-01-25: add collection config
 - 2025-01-25: refactor contract for gas efficiency
+- 2025-01-26: add whitelist merkle verification
