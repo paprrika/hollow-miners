@@ -33,3 +33,4 @@
 - 2025-01-25: refactor contract for gas efficiency
 - 2025-01-26: add whitelist merkle verification
 - 2025-01-27: improve error handling in deploy script
+- 2025-01-31: add CI workflow
