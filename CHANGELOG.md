@@ -35,3 +35,4 @@
 - 2025-01-27: improve error handling in deploy script
 - 2025-01-31: add CI workflow
 - 2025-01-31: add initial project scaffold
+- 2025-01-31: optimize tokenURI loop
