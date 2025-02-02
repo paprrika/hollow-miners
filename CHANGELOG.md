@@ -36,3 +36,4 @@
 - 2025-01-31: add CI workflow
 - 2025-01-31: add initial project scaffold
 - 2025-01-31: optimize tokenURI loop
+- 2025-02-02: fix nonce handling in mint
