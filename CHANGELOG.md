@@ -39,3 +39,4 @@
 - 2025-02-02: fix nonce handling in mint
 - 2025-02-02: add initial project scaffold
 - 2025-02-03: tweak gas limits in config
+- 2025-02-04: configure hardhat network
