@@ -44,3 +44,4 @@
 - 2025-02-04: add CI workflow
 - 2025-02-08: configure hardhat network
 - 2025-02-08: refactor contract for gas efficiency
+- 2025-02-08: tweak gas limits in config
