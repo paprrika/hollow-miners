@@ -42,3 +42,4 @@
 - 2025-02-04: configure hardhat network
 - 2025-02-04: add whitelist merkle verification
 - 2025-02-04: add CI workflow
+- 2025-02-08: configure hardhat network
