@@ -48,3 +48,4 @@
 - 2025-02-12: add CI workflow
 - 2025-02-12: add metadata generation script
 - 2025-02-13: refactor contract for gas efficiency
+- 2025-02-13: add .env.example
