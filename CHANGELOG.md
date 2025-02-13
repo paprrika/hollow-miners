@@ -47,3 +47,4 @@
 - 2025-02-08: tweak gas limits in config
 - 2025-02-12: add CI workflow
 - 2025-02-12: add metadata generation script
+- 2025-02-13: refactor contract for gas efficiency
