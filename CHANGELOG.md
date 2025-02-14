@@ -50,3 +50,4 @@
 - 2025-02-13: refactor contract for gas efficiency
 - 2025-02-13: add .env.example
 - 2025-02-13: improve error handling in deploy script
+- 2025-02-14: fix nonce handling in mint
