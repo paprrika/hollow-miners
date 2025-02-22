@@ -56,3 +56,4 @@
 - 2025-02-16: add initial project scaffold
 - 2025-02-19: add .env.example
 - 2025-02-21: clean up unused imports
+- 2025-02-22: add CI workflow
