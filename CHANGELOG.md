@@ -58,3 +58,4 @@
 - 2025-02-21: clean up unused imports
 - 2025-02-22: add CI workflow
 - 2025-02-22: update README with setup instructions
+- 2025-02-23: fix mint logic edge case
